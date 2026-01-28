@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { Menu, X, Rocket, PlayCircle } from 'lucide-react'
+import { Menu, X, Rocket } from 'lucide-react'
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -10,7 +10,7 @@ export default function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 100)
+      setScrolled(window.scrollY > 50)
     }
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
@@ -18,9 +18,7 @@ export default function Header() {
 
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-      scrolled 
-        ? 'glass shadow-lg py-3' 
-        : 'bg-white/95 backdrop-blur-sm py-5'
+      scrolled ? 'glass shadow-lg py-3' : 'bg-white/95 py-5'
     }`}>
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center">
@@ -41,32 +39,27 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            <Link href="/" className="text-gray-700 hover:text-blue-600 font-medium transition-colors relative group">
+            <Link href="/" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
               Home
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 group-hover:w-full transition-all duration-300"></span>
             </Link>
-            <Link href="/services" className="text-gray-700 hover:text-blue-600 font-medium transition-colors relative group">
-              Services
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 group-hover:w-full transition-all duration-300"></span>
+            <Link href="/services" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              Solutions
             </Link>
-            <Link href="/portfolio" className="text-gray-700 hover:text-blue-600 font-medium transition-colors relative group">
+            <Link href="/approach" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              Approach
+            </Link>
+            <Link href="/work" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
               Work
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 group-hover:w-full transition-all duration-300"></span>
             </Link>
-            <Link href="/about" className="text-gray-700 hover:text-blue-600 font-medium transition-colors relative group">
+            <Link href="/about" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
               About
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 group-hover:w-full transition-all duration-300"></span>
-            </Link>
-            <Link href="/careers" className="text-gray-700 hover:text-blue-600 font-medium transition-colors relative group">
-              Careers
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 group-hover:w-full transition-all duration-300"></span>
             </Link>
             <Link 
               href="/contact" 
               className="btn-primary flex items-center gap-2"
             >
               <Rocket size={18} />
-              Get Started
+              Start Journey
             </Link>
           </div>
 
@@ -83,47 +76,23 @@ export default function Header() {
         {isMenuOpen && (
           <div className="md:hidden mt-4 pb-4 animate-fadeIn">
             <div className="flex flex-col space-y-4 bg-white rounded-xl p-6 shadow-xl">
-              <Link 
-                href="/" 
-                className="text-gray-700 hover:text-blue-600 font-medium py-2"
-                onClick={() => setIsMenuOpen(false)}
-              >
+              <Link href="/" className="text-gray-700 hover:text-blue-600 font-medium py-2">
                 Home
               </Link>
-              <Link 
-                href="/services" 
-                className="text-gray-700 hover:text-blue-600 font-medium py-2"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Services
+              <Link href="/services" className="text-gray-700 hover:text-blue-600 font-medium py-2">
+                Solutions
               </Link>
-              <Link 
-                href="/portfolio" 
-                className="text-gray-700 hover:text-blue-600 font-medium py-2"
-                onClick={() => setIsMenuOpen(false)}
-              >
+              <Link href="/approach" className="text-gray-700 hover:text-blue-600 font-medium py-2">
+                Approach
+              </Link>
+              <Link href="/work" className="text-gray-700 hover:text-blue-600 font-medium py-2">
                 Work
               </Link>
-              <Link 
-                href="/about" 
-                className="text-gray-700 hover:text-blue-600 font-medium py-2"
-                onClick={() => setIsMenuOpen(false)}
-              >
+              <Link href="/about" className="text-gray-700 hover:text-blue-600 font-medium py-2">
                 About
               </Link>
-              <Link 
-                href="/careers" 
-                className="text-gray-700 hover:text-blue-600 font-medium py-2"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Careers
-              </Link>
-              <Link 
-                href="/contact" 
-                className="btn-primary w-full text-center py-3"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Get Started
+              <Link href="/contact" className="btn-primary w-full text-center py-3">
+                Start Journey
               </Link>
             </div>
           </div>
