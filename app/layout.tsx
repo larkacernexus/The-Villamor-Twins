@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Inter, Space_Grotesk } from 'next/font/google'
+import { ThemeProvider } from '@/app/context/ThemeContext'
 import './globals.css'
 
 const inter = Inter({ 
@@ -13,8 +14,8 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Larkacer-Nexus | Your Partner in Digital Innovation & Growth',
-  description: 'We craft tailored digital solutions that drive growth, efficiency, and innovation for businesses of all sizes.',
+  title: 'Larkacer-Nexus | Engineering Digital Dominance',
+  description: 'High-performance digital solutions and Tier-1 engineering pods.',
 }
 
 export default function RootLayout({
@@ -23,13 +24,14 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`} suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
       </head>
-      <body className="font-sans">
-        {children}
+      <body className="font-sans antialiased">
+        <ThemeProvider>
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   )

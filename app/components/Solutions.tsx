@@ -1,6 +1,6 @@
 'use client'
 
-import { Code, Users, BarChart, Headphones } from 'lucide-react'
+import { Code, Users, BarChart, Headphones, ArrowRight, CheckCircle2, Sparkles } from 'lucide-react'
 import Link from 'next/link'
 
 export default function Solutions() {
@@ -8,69 +8,80 @@ export default function Solutions() {
     {
       icon: <Code className="w-8 h-8" />,
       title: "Digital Product Development",
-      description: "From concept to launch, we build custom digital products tailored to your specific business needs.",
+      description: "Engineering bespoke digital infrastructure. We build high-performance platforms designed for global scale.",
       highlights: [
-        "Custom web applications",
-        "Business systems & platforms",
-        "Mobile-responsive solutions",
-        "Scalable architectures"
+        "Full-stack custom applications",
+        "Enterprise-grade platforms",
+        "High-availability architecture",
+        "API-first ecosystem design"
       ],
-      ctaText: "Explore Development",
-      link: "/services#development"
+      ctaText: "Access Tech Stack",
+      link: "/services#development",
+      accent: "group-hover:border-blue-500/50"
     },
     {
       icon: <Users className="w-8 h-8" />,
       title: "Digital Workforce Solutions",
-      description: "Extend your team with our skilled Filipino professionals who integrate seamlessly with your operations.",
+      description: "Direct integration of the top 1% of Filipino engineering and technical talent into your internal workflows.",
       highlights: [
-        "Virtual Assistant teams",
-        "Technical support specialists",
-        "Process automation experts",
-        "Operational efficiency"
+        "Dedicated engineering pods",
+        "L3 Technical support units",
+        "Autonomous process experts",
+        "Seamless workflow sync"
       ],
-      ctaText: "Build Your Team",
-      link: "/services#workforce"
+      ctaText: "Deploy Talent",
+      link: "/services#workforce",
+      accent: "group-hover:border-cyan-500/50"
     },
     {
       icon: <BarChart className="w-8 h-8" />,
       title: "Technology Transformation",
-      description: "Navigate digital change with confidence. We help modernize systems and implement new technologies.",
+      description: "Modernizing legacy systems with surgical precision. We bridge the gap between technical debt and future-readiness.",
       highlights: [
-        "Digital strategy consulting",
-        "Legacy system modernization",
-        "Innovation implementation",
-        "Technology roadmap planning"
+        "Legacy stack migration",
+        "Cloud-native optimization",
+        "Data pipeline engineering",
+        "Security architecture audits"
       ],
-      ctaText: "Transform Your Tech",
-      link: "/services#transformation"
+      ctaText: "Initiate Transformation",
+      link: "/services#transformation",
+      accent: "group-hover:border-indigo-500/50"
     },
     {
       icon: <Headphones className="w-8 h-8" />,
-      title: "Ongoing Digital Partnership",
-      description: "Digital success requires continuous attention. We ensure your solutions keep delivering value.",
+      title: "Continuous Engineering",
+      description: "System integrity isn't a milestone; it's a constant. We provide persistent monitoring and iterative improvement.",
       highlights: [
-        "Maintenance & support",
-        "Performance optimization",
-        "Growth-focused iterations",
-        "Strategic guidance"
+        "24/7 System telemetry",
+        "Proactive patch management",
+        "Feature velocity scaling",
+        "Strategic infra consulting"
       ],
-      ctaText: "Partner With Us",
-      link: "/services#partnership"
+      ctaText: "Establish Partnership",
+      link: "/services#partnership",
+      accent: "group-hover:border-emerald-500/50"
     }
   ]
 
   return (
-    <section id="solutions" className="section-padding bg-gradient-to-b from-white to-gray-50">
-      <div className="container mx-auto">
-        <div className="text-center mb-16 fade-in">
-          <span className="inline-block px-4 py-1 bg-blue-100 text-blue-600 rounded-full text-sm font-semibold mb-4">
-            Our Solutions
-          </span>
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 font-heading">
-            Comprehensive Digital Solutions
+    <section id="solutions" className="py-32 relative overflow-hidden transition-colors duration-500">
+      {/* Background Hardware Texture */}
+      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-[0.03] dark:opacity-10 pointer-events-none" />
+      
+      <div className="container mx-auto px-6 md:px-8 relative z-10">
+        <div className="max-w-3xl mb-20 text-left">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-blue-500/5 border border-blue-500/20 text-blue-600 dark:text-blue-400 rounded-full mb-6">
+            <Sparkles size={14} />
+            <span className="text-[10px] font-bold uppercase tracking-[0.3em]">Operational Catalog</span>
+          </div>
+          <h2 className="text-5xl md:text-7xl font-heading font-bold mb-8 tracking-tighter nexus-text-main leading-none">
+            Precision <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500 dark:from-blue-400 dark:to-cyan-300">
+              Digital Solutions.
+            </span>
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            End-to-end digital partnership for businesses at every stage
+          <p className="text-xl nexus-text-muted font-light max-w-xl leading-relaxed">
+            Modular engineering services designed to eliminate friction and maximize technical ROI across the entire stack.
           </p>
         </div>
 
@@ -78,38 +89,40 @@ export default function Solutions() {
           {solutions.map((solution, index) => (
             <div 
               key={index}
-              className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden group"
+              className={`group relative nexus-card rounded-[2.5rem] transition-all duration-500 overflow-hidden ${solution.accent}`}
             >
-              <div className="h-2 bg-gradient-to-r from-blue-500 to-purple-500"></div>
-              <div className="p-8">
-                <div className="w-16 h-16 bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl flex items-center justify-center mb-6 group-hover:from-blue-100 group-hover:to-blue-200 transition-all duration-300">
-                  <div className="text-blue-600">
+              <div className="p-10 md:p-12">
+                <div className="flex flex-col md:flex-row md:items-center gap-6 mb-8">
+                  <div className="w-16 h-16 bg-blue-600/10 rounded-2xl flex items-center justify-center text-blue-600 dark:text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-all duration-500 shadow-lg shadow-blue-500/5">
                     {solution.icon}
                   </div>
+                  <h3 className="text-3xl font-bold nexus-text-main tracking-tight">{solution.title}</h3>
                 </div>
                 
-                <h3 className="text-2xl font-bold mb-4">{solution.title}</h3>
-                <p className="text-gray-600 mb-6">{solution.description}</p>
+                <p className="nexus-text-muted text-lg mb-8 font-light leading-relaxed">
+                  {solution.description}
+                </p>
                 
-                <ul className="space-y-3 mb-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
                   {solution.highlights.map((highlight, idx) => (
-                    <li key={idx} className="flex items-center gap-3">
-                      <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                      <span className="text-gray-700">{highlight}</span>
-                    </li>
+                    <div key={idx} className="flex items-center gap-3">
+                      <CheckCircle2 className="w-4 h-4 text-blue-600/40 dark:text-blue-400/40" />
+                      <span className="text-sm nexus-text-muted font-medium tracking-wide">{highlight}</span>
+                    </div>
                   ))}
-                </ul>
+                </div>
                 
                 <Link 
                   href={solution.link}
-                  className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold group/link"
+                  className="inline-flex items-center gap-3 nexus-text-main font-bold group/link bg-gray-100 dark:bg-white/5 py-3 px-6 rounded-xl hover:bg-blue-600 hover:text-white transition-all duration-300 border border-[var(--card-border)]"
                 >
-                  {solution.ctaText}
-                  <svg className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
+                  <span className="text-[10px] uppercase tracking-widest">{solution.ctaText}</span>
+                  <ArrowRight className="w-4 h-4 group-hover/link:translate-x-2 transition-transform" />
                 </Link>
               </div>
+              
+              {/* Animated Accent Line */}
+              <div className="absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-blue-500/40 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700"></div>
             </div>
           ))}
         </div>
