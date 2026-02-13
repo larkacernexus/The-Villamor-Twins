@@ -57,8 +57,6 @@ const Counter = ({ count, suffix = '', prefix = '', decimals = 0 }: CounterProps
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden transition-colors duration-500 pt-20">
-      {/* Nexus Background System - Carbon fiber subtle overlay */}
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-[0.03] dark:opacity-20 pointer-events-none" />
       
       {/* Ambient Glows - Using soft opacities for adaptive theme compatibility */}
       <div className="absolute top-1/4 -right-24 w-[500px] h-[500px] bg-blue-600/5 dark:bg-blue-600/10 rounded-full blur-[120px] pointer-events-none" />

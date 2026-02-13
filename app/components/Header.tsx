@@ -25,8 +25,8 @@ export default function Header() {
   // Determine which logo to show
   // resolvedTheme handles 'system' preference as well as explicit light/dark
   const logoSrc = mounted && resolvedTheme === 'dark' 
-    ? "/images/company_logo/lanlight.png" 
-    : "/images/company_logo/landark.png"
+    ? "/images/company_logo/landark.png" 
+    : "/images/company_logo/lanlight.png" 
 
   return (
     <header>

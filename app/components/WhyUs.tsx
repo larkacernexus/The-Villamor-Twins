@@ -36,8 +36,6 @@ export default function WhyUs() {
 
   return (
     <section className="py-32 relative overflow-hidden transition-colors duration-500">
-      {/* Background Texture */}
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-[0.03] dark:opacity-10 pointer-events-none" />
       
       <div className="container mx-auto px-6 md:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-end mb-24">

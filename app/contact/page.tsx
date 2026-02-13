@@ -71,7 +71,6 @@ export default function ContactPage() {
       <main>
         {/* --- HERO SECTION (Nexus Standard) --- */}
         <section className="relative pt-32 pb-20 md:pt-48 md:pb-24 px-4 md:px-8 overflow-hidden">
-          <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-[0.03] dark:opacity-20 pointer-events-none" />
           <div className="absolute -top-24 -right-24 w-96 h-96 bg-blue-600/5 dark:bg-blue-600/20 rounded-full blur-[120px] pointer-events-none" />
           
           <div className="container mx-auto relative z-10">

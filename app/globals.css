@@ -7,37 +7,37 @@
   --font-heading: var(--font-space-grotesk), ui-sans-serif;
 }
 
-/* Base Styles */
 :root {
-  --bg-main: #ffffff;
-  --text-main: #111827; /* gray-900 */
-  --text-muted: #4b5563; /* gray-600 */
-  --card-bg: #f9fafb; /* gray-50 */
-  --card-border: #e5e7eb; /* gray-200 */
+  --bg-main: #ffffff;      /* Pure White */
+  --text-main: #0f172a;    /* Slate 900 */
+  --text-muted: #64748b;   /* Slate 500 */
+  --card-bg: #ffffff;
+  --card-border: #f1f5f9;  /* Very subtle border */
+  --header-bg: #ffffff;
 }
 
-/* Dark Mode Overrides */
 .dark {
-  --bg-main: #0a0f1c;
-  --text-main: #f9fafb;
-  --text-muted: #9ca3af; /* gray-400 */
-  --card-bg: rgba(255, 255, 255, 0.03);
-  --card-border: rgba(255, 255, 255, 0.1);
+  --bg-main: #020617;      /* Rich Dark Slate */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --card-bg: rgba(30, 41, 59, 0.5);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --header-bg: #020617;
 }
 
 body {
   background-color: var(--bg-main);
   color: var(--text-main);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition: background-color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Utility to ensure cards look good in both modes */
 .nexus-card {
   background-color: var(--card-bg);
   border: 1px solid var(--card-border);
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.02);
   transition: all 0.3s ease;
 }
 
 .nexus-text-main { color: var(--text-main); }
 .nexus-text-muted { color: var(--text-muted); }
-

@@ -40,8 +40,6 @@ export default function Process() {
 
   return (
     <section className="py-32 bg-[#0a0f1c] relative overflow-hidden border-t border-white/5">
-      {/* Background Tech Texture */}
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-left mb-20">
